@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sivapriyan B
 
-<!--
-**sivapriyan-02/sivapriyan-02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CSE student at Government College of Technology, Coimbatore, interested in full-stack development and building practical web applications. I'm seeking a software development internship.
 
-Here are some ideas to get you started:
+## Skills
+Java, C, Python, JavaScript | HTML, CSS, PHP | MySQL and SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Foundations: data structures and algorithms, OOP, DBMS, operating systems and networks.
+
+## Selected projects
+- **Student Attendance Management System**: PHP and MySQL application for attendance recording, management and reports.
+- **Smart Parking System**: DBMS mini project for parking slots, vehicle entry and exit, fees and revenue reports.
+
+## Explore
+[View my portfolio](https://sivapriyan-02.github.io/portfolio-/) for more about my projects and background.
